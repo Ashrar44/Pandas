@@ -1,0 +1,19 @@
+Pandas
+
+pandas is a python module that makes data science easy and effective
+
+data science or data analysis is a process of analyzing large set of data  points to get answers on questions related to that data set
+
+pandas paths symbol only allowed '\\' , '/'
+data frame(datastructure) is a main object in pandas. it is used to represent data  with rows and columns (tabular or excel spreadsheet like data)
+
+https://github.com/codebasics/py/tree/master/pandas
+pandas series operation
+pandas io for tools
+regex
+pivot allows you to transform or reshape data
+pivot table is used to summarize and aggregate data inside dataframe
+melt is used to transform or reshape data
+In statistics, a contingency table (also known as cross tabulation or crosstab) is a type of table in a matrix format that displays the (multivariate) frequency distribution of the variables
+timeseries is a set of data points indexed in time order
+most common problem in data analysis is lack of uniformity in the structure of input data
